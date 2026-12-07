@@ -1,0 +1,29 @@
+# --- Environnement Python ---
+venv/
+.venv/
+env/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# --- dbt : fichiers générés ---
+target/          # SQL compilé + site dbt docs (régénéré à chaque run)
+dbt_packages/    # packages installés par `dbt deps`
+logs/            # journaux d'exécution
+.user.yml        # identifiant anonyme de dbt
+
+# --- DuckDB : base locale (recréée par dbt seed + dbt run) ---
+*.duckdb
+*.duckdb.wal
+
+# --- Streamlit ---
+.streamlit/secrets.toml
+
+# --- Secrets ---
+.env
+
+# --- Système / éditeur ---
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
