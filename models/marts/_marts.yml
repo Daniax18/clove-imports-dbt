@@ -1,0 +1,22 @@
+version: 2
+
+models:
+  - name: fct_clove_price_per_kg
+    description: "Prix moyen mensuel du girofle importé (USD/kg), par pays importateur. Source : ITC Trade Map, SH 090710."
+    columns:
+      - name: country_month_id
+        description: "Clé unique : code pays + mois (ex. 699-201601)."
+        tests:
+          - unique
+          - not_null
+
+      - name: price_usd_per_kg
+        description: "Valeur en USD divisée par la quantité en kg."
+        tests:
+          - not_null
+
+      - name: year
+        tests:
+          - accepted_values:
+              values: [2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025, 2026]
+              quote: false

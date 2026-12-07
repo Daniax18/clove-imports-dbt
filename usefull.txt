@@ -9,3 +9,23 @@ dbt test --select staging
 
 # Preview 5 rows from the clove import quantity model
 dbt show --select stg_trademap__clove_import_qty --limit 5
+
+# prix moyens par pays en 2025
+select country, round(avg(price_usd_per_kg), 2) as avg_price, round(sum(quantity_kg)/1000) as tonnes from fct_clove_price_per_kg where year = 2023 group by country order by tonnes desc
+
+#Test de sql 
+SELECT
+    country,
+    year,
+    ARG_MAX(month, quantity_kg) AS month_winner,
+    MAX(quantity_kg)/1000 AS max_quantity_tonnes,
+    ARG_MAX(price_usd_per_kg, quantity_kg) AS pu,
+FROM fct_clove_price_per_kg
+WHERE country_code = 480
+GROUP BY year, country
+ORDER BY year;
+
+==> Voir le month winner
+
+# dbt build
+enchaîne seed, run et test dans l'ordre du DAG. Si un modèle échoue à ses tests, les modèles qui en dépendent ne sont pas construits.

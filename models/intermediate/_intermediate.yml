@@ -1,0 +1,5 @@
+version: 2
+
+models:
+  - name: int_clove_imports_joined
+    description: "Valeur et quantité mensuelles des importations de girofle, jointes par pays et par mois."
