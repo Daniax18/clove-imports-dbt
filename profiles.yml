@@ -1,0 +1,23 @@
+# Connection profile name
+# Must match the profile defined in dbt_project.yml
+clove_imports:
+
+  # Default execution environment
+  target: dev
+
+  # Available connection configurations
+  outputs:
+
+    # Development environment
+    dev:
+
+      # Database adapter used by dbt
+      type: duckdb
+
+      # Path to the DuckDB database file
+      # The file is created automatically if it does not exist
+      path: clove.duckdb
+
+      # Maximum number of dbt execution threads
+      # Allows independent models to run in parallel
+      threads: 4
