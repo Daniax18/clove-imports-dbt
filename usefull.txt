@@ -1,0 +1,11 @@
+# Load CSV seed files and rebuild seed tables into duckdb
+dbt seed --full-refresh
+
+# Execute staging models => Create all views
+dbt run --select staging
+
+# Run data quality tests on staging models
+dbt test --select staging
+
+# Preview 5 rows from the clove import quantity model
+dbt show --select stg_trademap__clove_import_qty --limit 5
