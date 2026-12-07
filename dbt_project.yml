@@ -50,3 +50,7 @@ models:
     # Provides data for Streamlit dashboards and Plotly visualizations
     marts:
       +materialized: table
+
+seeds:
+  clove_imports:
+    +quote_columns: true   # nos noms de colonnes commencent par des chiffres

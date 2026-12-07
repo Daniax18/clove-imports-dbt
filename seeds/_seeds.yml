@@ -1,0 +1,18 @@
+version: 2
+
+seeds:
+  - name: cloves_world_imports_values_2016_2026
+    description: "ITC Trade Map, SH 090710 (girofle) : valeur mensuelle des importations par pays, en milliers d'USD (janv. 2016 → mai 2026)."
+    config:
+      column_types:
+        reporterCd: varchar
+        partnerCd: varchar
+        productCd: varchar
+
+  - name: cloves_world_imports_qty_2016_2026
+    description: "ITC Trade Map, SH 090710 (girofle) : quantité mensuelle importée par pays, en kg, avec une colonne d'unité par mois (janv. 2016 → mai 2026)."
+    config:
+      column_types:
+        reporterCd: varchar
+        partnerCd: varchar
+        productCd: varchar
