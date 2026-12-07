@@ -1,0 +1,1 @@
+select country, round(avg(price_usd_per_kg), 2) as avg_price, round(sum(quantity_kg)/1000) as tonnes from "clove"."main"."fct_clove_price_per_kg" where year = 2025 group by country order by tonnes desc
