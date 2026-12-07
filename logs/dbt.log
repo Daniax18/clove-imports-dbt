@@ -1,0 +1,88 @@
+[0m23:59:08.686644 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001E3E3FF63C0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001E3E1BF4CD0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001E3E69B3890>]}
+
+
+============================== 23:59:08.692259 | 89c5a4f2-f2c8-4b02-870d-4d55fa9f5a4c ==============================
+[0m23:59:08.692259 [info ] [MainThread]: Running with dbt=1.12.8
+[0m23:59:08.692878 [debug] [MainThread]: running dbt with arguments {'static_parser': 'True', 'no_print': 'None', 'version_check': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'target_path': 'None', 'maximum_seed_size_mib': '1', 'printer_width': '80', 'write_json': 'True', 'introspect': 'True', 'log_cache_events': 'False', 'empty': 'None', 'cache_selected_only': 'False', 'log_format': 'default', 'debug': 'False', 'fail_fast': 'False', 'partial_parse': 'True', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'profiles_dir': 'C:\\Users\\USER\\.dbt', 'indirect_selection': 'eager', 'hints_enabled': 'True', 'use_colors': 'True', 'use_experimental_parser': 'False', 'invocation_command': 'dbt debug', 'log_path': 'C:\\dev\\repos\\git\\clove-imports-dbt\\logs'}
+[0m23:59:08.726264 [info ] [MainThread]: dbt version: 1.12.8
+[0m23:59:08.726823 [info ] [MainThread]: python version: 3.14.2
+[0m23:59:08.727138 [info ] [MainThread]: python path: C:\dev\repos\git\clove-imports-dbt\venv\Scripts\python.exe
+[0m23:59:08.727482 [info ] [MainThread]: os info: Windows-11-10.0.26300-SP0
+[0m23:59:08.727869 [info ] [MainThread]: Using profiles dir at C:\Users\USER\.dbt
+[0m23:59:08.728149 [info ] [MainThread]: Using profiles.yml file at C:\Users\USER\.dbt\profiles.yml
+[0m23:59:08.728432 [info ] [MainThread]: Using dbt_project.yml file at C:\dev\repos\git\clove-imports-dbt\dbt_project.yml
+[0m23:59:08.850601 [info ] [MainThread]: Configuration:
+[0m23:59:08.851446 [info ] [MainThread]:   profiles.yml file [[31mERROR not found[0m]
+[0m23:59:08.852144 [info ] [MainThread]:   dbt_project.yml file [[32mOK found and valid[0m]
+[0m23:59:08.852694 [info ] [MainThread]: Required dependencies:
+[0m23:59:08.853491 [debug] [MainThread]: Executing "git --help"
+[0m23:59:08.902079 [debug] [MainThread]: STDOUT: "b"usage: git [-v | --version] [-h | --help] [-C <path>] [-c <name>=<value>]\n           [--exec-path[=<path>]] [--html-path] [--man-path] [--info-path]\n           [-p | --paginate | -P | --no-pager] [--no-replace-objects] [--no-lazy-fetch]\n           [--no-optional-locks] [--no-advice] [--bare] [--git-dir=<path>]\n           [--work-tree=<path>] [--namespace=<name>] [--config-env=<name>=<envvar>]\n           <command> [<args>]\n\nThese are common Git commands used in various situations:\n\nstart a working area (see also: git help tutorial)\n   clone      Clone a repository into a new directory\n   init       Create an empty Git repository or reinitialize an existing one\n\nwork on the current change (see also: git help everyday)\n   add        Add file contents to the index\n   mv         Move or rename a file, a directory, or a symlink\n   restore    Restore working tree files\n   rm         Remove files from the working tree and from the index\n\nexamine the history and state (see also: git help revisions)\n   bisect     Use binary search to find the commit that introduced a bug\n   diff       Show changes between commits, commit and working tree, etc\n   grep       Print lines matching a pattern\n   log        Show commit logs\n   show       Show various types of objects\n   status     Show the working tree status\n\ngrow, mark and tweak your common history\n   backfill   Download missing objects in a partial clone\n   branch     List, create, or delete branches\n   commit     Record changes to the repository\n   merge      Join two or more development histories together\n   rebase     Reapply commits on top of another base tip\n   reset      Reset current HEAD to the specified state\n   switch     Switch branches\n   tag        Create, list, delete or verify a tag object signed with GPG\n\ncollaborate (see also: git help workflows)\n   fetch      Download objects and refs from another repository\n   pull       Fetch from and integrate with another repository or a local branch\n   push       Update remote refs along with associated objects\n\n'git help -a' and 'git help -g' list available subcommands and some\nconcept guides. See 'git help <command>' or 'git help <concept>'\nto read about a specific subcommand or concept.\nSee 'git help git' for an overview of the system.\n""
+[0m23:59:08.902633 [debug] [MainThread]: STDERR: "b''"
+[0m23:59:08.903203 [info ] [MainThread]:  - git [[32mOK found[0m]
+
+[0m23:59:08.903783 [info ] [MainThread]: Connection test skipped since no profile was found
+[0m23:59:08.904279 [info ] [MainThread]: [31m1 check failed:[0m
+[0m23:59:08.904858 [info ] [MainThread]: dbt looked for a profiles.yml file in C:\Users\USER\.dbt\profiles.yml, but did
+not find one. For more information on configuring your profile, consult the
+documentation:
+
+https://docs.getdbt.com/docs/configure-your-profile
+
+
+[0m23:59:08.905812 [debug] [MainThread]: Command `dbt debug` failed at 23:59:08.905676 after 0.43 seconds
+[0m23:59:08.906303 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001E3E68B7950>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001E3E6BA6F90>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001E3E1BEA250>]}
+[0m23:59:08.906669 [debug] [MainThread]: Flushing usage events
+[0m23:59:10.458697 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m23:59:45.205083 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001DF25A063C0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001DF235F4CD0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001DF283AB9D0>]}
+
+
+============================== 23:59:45.211028 | 16bf7a12-336d-468d-bf30-70bef3500da8 ==============================
+[0m23:59:45.211028 [info ] [MainThread]: Running with dbt=1.12.8
+[0m23:59:45.211807 [debug] [MainThread]: running dbt with arguments {'static_parser': 'True', 'no_print': 'None', 'version_check': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'target_path': 'None', 'maximum_seed_size_mib': '1', 'printer_width': '80', 'write_json': 'True', 'introspect': 'True', 'log_cache_events': 'False', 'empty': 'None', 'cache_selected_only': 'False', 'log_format': 'default', 'debug': 'False', 'fail_fast': 'False', 'profiles_dir': 'C:\\dev\\repos\\git\\clove-imports-dbt', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'partial_parse': 'True', 'indirect_selection': 'eager', 'hints_enabled': 'True', 'invocation_command': 'dbt debug', 'use_experimental_parser': 'False', 'use_colors': 'True', 'log_path': 'C:\\dev\\repos\\git\\clove-imports-dbt\\logs'}
+[0m23:59:45.246499 [info ] [MainThread]: dbt version: 1.12.8
+[0m23:59:45.247141 [info ] [MainThread]: python version: 3.14.2
+[0m23:59:45.247669 [info ] [MainThread]: python path: C:\dev\repos\git\clove-imports-dbt\venv\Scripts\python.exe
+[0m23:59:45.248245 [info ] [MainThread]: os info: Windows-11-10.0.26300-SP0
+[0m23:59:45.689403 [info ] [MainThread]: Using profiles dir at C:\dev\repos\git\clove-imports-dbt
+[0m23:59:45.690017 [info ] [MainThread]: Using profiles.yml file at C:\dev\repos\git\clove-imports-dbt\profiles.yml
+[0m23:59:45.690538 [info ] [MainThread]: Using dbt_project.yml file at C:\dev\repos\git\clove-imports-dbt\dbt_project.yml
+[0m23:59:45.694037 [info ] [MainThread]: adapter type: duckdb
+[0m23:59:45.694666 [info ] [MainThread]: adapter version: 1.11.1
+[0m23:59:45.821381 [info ] [MainThread]: Configuration:
+[0m23:59:45.822233 [info ] [MainThread]:   profiles.yml file [[32mOK found and valid[0m]
+[0m23:59:45.822799 [info ] [MainThread]:   dbt_project.yml file [[32mOK found and valid[0m]
+[0m23:59:45.823387 [info ] [MainThread]: Required dependencies:
+[0m23:59:45.823977 [debug] [MainThread]: Executing "git --help"
+[0m23:59:45.876231 [debug] [MainThread]: STDOUT: "b"usage: git [-v | --version] [-h | --help] [-C <path>] [-c <name>=<value>]\n           [--exec-path[=<path>]] [--html-path] [--man-path] [--info-path]\n           [-p | --paginate | -P | --no-pager] [--no-replace-objects] [--no-lazy-fetch]\n           [--no-optional-locks] [--no-advice] [--bare] [--git-dir=<path>]\n           [--work-tree=<path>] [--namespace=<name>] [--config-env=<name>=<envvar>]\n           <command> [<args>]\n\nThese are common Git commands used in various situations:\n\nstart a working area (see also: git help tutorial)\n   clone      Clone a repository into a new directory\n   init       Create an empty Git repository or reinitialize an existing one\n\nwork on the current change (see also: git help everyday)\n   add        Add file contents to the index\n   mv         Move or rename a file, a directory, or a symlink\n   restore    Restore working tree files\n   rm         Remove files from the working tree and from the index\n\nexamine the history and state (see also: git help revisions)\n   bisect     Use binary search to find the commit that introduced a bug\n   diff       Show changes between commits, commit and working tree, etc\n   grep       Print lines matching a pattern\n   log        Show commit logs\n   show       Show various types of objects\n   status     Show the working tree status\n\ngrow, mark and tweak your common history\n   backfill   Download missing objects in a partial clone\n   branch     List, create, or delete branches\n   commit     Record changes to the repository\n   merge      Join two or more development histories together\n   rebase     Reapply commits on top of another base tip\n   reset      Reset current HEAD to the specified state\n   switch     Switch branches\n   tag        Create, list, delete or verify a tag object signed with GPG\n\ncollaborate (see also: git help workflows)\n   fetch      Download objects and refs from another repository\n   pull       Fetch from and integrate with another repository or a local branch\n   push       Update remote refs along with associated objects\n\n'git help -a' and 'git help -g' list available subcommands and some\nconcept guides. See 'git help <command>' or 'git help <concept>'\nto read about a specific subcommand or concept.\nSee 'git help git' for an overview of the system.\n""
+[0m23:59:45.876738 [debug] [MainThread]: STDERR: "b''"
+[0m23:59:45.877151 [info ] [MainThread]:  - git [[32mOK found[0m]
+
+[0m23:59:45.877622 [info ] [MainThread]: Connection:
+[0m23:59:45.878083 [info ] [MainThread]:   database: clove
+[0m23:59:45.878461 [info ] [MainThread]:   schema: main
+[0m23:59:45.878813 [info ] [MainThread]:   path: clove.duckdb
+[0m23:59:45.879108 [info ] [MainThread]:   config_options: None
+[0m23:59:45.879384 [info ] [MainThread]:   extensions: None
+[0m23:59:45.879659 [info ] [MainThread]:   settings: {}
+[0m23:59:45.879924 [info ] [MainThread]:   external_root: .
+[0m23:59:45.880177 [info ] [MainThread]:   use_credential_provider: None
+[0m23:59:45.880442 [info ] [MainThread]:   attach: None
+[0m23:59:45.880701 [info ] [MainThread]:   filesystems: None
+[0m23:59:45.880962 [info ] [MainThread]:   remote: None
+[0m23:59:45.881212 [info ] [MainThread]:   plugins: None
+[0m23:59:45.881458 [info ] [MainThread]:   disable_transactions: False
+[0m23:59:45.881921 [info ] [MainThread]: Registered adapter: duckdb=1.11.1
+[0m23:59:46.116291 [debug] [MainThread]: Acquiring new duckdb connection 'debug'
+[0m23:59:51.077395 [debug] [MainThread]: Using duckdb connection "debug"
+[0m23:59:51.078545 [debug] [MainThread]: On debug: select 1 as id
+[0m23:59:51.079399 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m23:59:51.149994 [debug] [MainThread]: SQL status: OK in 0.071 seconds
+[0m23:59:51.151436 [debug] [MainThread]: On debug: Close
+[0m23:59:51.151901 [info ] [MainThread]:   Connection test: [[32mOK connection ok[0m]
+
+[0m23:59:51.152502 [info ] [MainThread]: [32mAll checks passed![0m
+[0m23:59:51.153608 [debug] [MainThread]: Command `dbt debug` succeeded at 23:59:51.153476 after 6.13 seconds
+[0m23:59:51.154044 [debug] [MainThread]: Connection 'debug' was properly closed.
+[0m23:59:51.154412 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001DF28888510>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001DF2895DEB0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001DF2886BDF0>]}
+[0m23:59:51.154884 [debug] [MainThread]: Flushing usage events
+[0m23:59:52.450508 [debug] [MainThread]: An error was encountered while trying to flush usage events
