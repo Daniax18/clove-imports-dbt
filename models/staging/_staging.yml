@@ -5,19 +5,20 @@ models:
     description: "Valeur mensuelle des importations de girofle par pays, en format long (une ligne par pays × mois)."
     columns:
       - name: country_code
-        tests: [not_null]
+        data_tests: [not_null]
       - name: period_month
-        tests: [not_null]
+        data_tests: [not_null]
 
   - name: stg_trademap__clove_import_qty
     description: "Quantité mensuelle importée de girofle par pays, en kg, en format long."
     columns:
       - name: country_code
-        tests: [not_null]
+        data_tests: [not_null]
       - name: period_month
-        tests: [not_null]
+        data_tests: [not_null]
       - name: quantity_unit
         description: "Unité déclarée par Trade Map. Vide quand la quantité vaut 0."
-        tests:
+        data_tests:
           - accepted_values:
-              values: ['Kilograms']
+              arguments:
+                values: ['Kilograms']

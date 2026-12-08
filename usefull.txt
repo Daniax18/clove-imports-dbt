@@ -29,3 +29,7 @@ ORDER BY year;
 
 # dbt build
 enchaîne seed, run et test dans l'ordre du DAG. Si un modèle échoue à ses tests, les modèles qui en dépendent ne sont pas construits.
+
+#docs
+dbt docs generate
+dbt docs serve

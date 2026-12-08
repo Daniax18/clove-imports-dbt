@@ -1874,3 +1874,693 @@ select
 [0m01:22:51.488555 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000012E46D5C7D0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000012E46D59B20>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000012E46D59910>]}
 [0m01:22:51.488853 [debug] [MainThread]: Flushing usage events
 [0m01:22:52.736663 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m23:52:31.707976 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001469CB663C0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001469A764CD0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001469F583890>]}
+
+
+============================== 23:52:31.713782 | e4725103-e710-435b-a526-688e6bf79d62 ==============================
+[0m23:52:31.713782 [info ] [MainThread]: Running with dbt=1.12.8
+[0m23:52:31.714470 [debug] [MainThread]: running dbt with arguments {'version_check': 'True', 'no_print': 'None', 'static_parser': 'True', 'target_path': 'None', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'maximum_seed_size_mib': '1', 'printer_width': '80', 'write_json': 'True', 'introspect': 'True', 'log_cache_events': 'False', 'empty': 'None', 'cache_selected_only': 'False', 'log_format': 'default', 'debug': 'False', 'fail_fast': 'False', 'partial_parse': 'True', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'profiles_dir': 'C:\\dev\\repos\\git\\clove-imports-dbt', 'use_colors': 'True', 'hints_enabled': 'True', 'indirect_selection': 'eager', 'use_experimental_parser': 'False', 'invocation_command': 'dbt docs generate', 'log_path': 'C:\\dev\\repos\\git\\clove-imports-dbt\\logs'}
+[0m23:52:32.245464 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': 'e4725103-e710-435b-a526-688e6bf79d62', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001469F853A80>]}
+[0m23:52:32.308807 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': 'e4725103-e710-435b-a526-688e6bf79d62', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001469F503130>]}
+[0m23:52:32.324144 [info ] [MainThread]: Registered adapter: duckdb=1.11.1
+[0m23:52:32.655659 [debug] [MainThread]: checksum: 37efc8d4d0c8de051bcaabc664052e58e873dde90f2dff03b7fd96337b590fd7, vars: {}, profile: clove_imports, target: dev, version: 1.12.8
+[0m23:52:35.961460 [debug] [MainThread]: Partial parsing enabled: 0 files deleted, 1 files added, 1 files changed.
+[0m23:52:35.961911 [debug] [MainThread]: Partial parsing: added file: clove_imports://models\overview.md
+[0m23:52:35.962376 [debug] [MainThread]: Partial parsing: updated file: clove_imports://models\marts\_marts.yml
+[0m23:52:36.465040 [warn ] [MainThread]: [[33mWARNING[0m][MissingArgumentsPropertyInGenericTestDeprecation]: Deprecated
+functionality
+Found top-level arguments to test `accepted_values` defined on
+'fct_clove_price_per_kg' in package 'clove_imports' (models\marts\_marts.yml).
+Arguments to generic tests should be nested under the `arguments` property.
+[0m23:52:36.465778 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'deprecation', 'label': 'e4725103-e710-435b-a526-688e6bf79d62', 'property_': 'warn', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001469FFF9D50>]}
+[0m23:52:36.567254 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'load_project', 'label': 'e4725103-e710-435b-a526-688e6bf79d62', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000146A046C7D0>]}
+[0m23:52:36.604614 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'resource_counts', 'label': 'e4725103-e710-435b-a526-688e6bf79d62', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000146A059D010>]}
+[0m23:52:36.605420 [info ] [MainThread]: Found 2 seeds, 4 models, 5 data tests, 514 macros
+[0m23:52:36.606213 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': 'e4725103-e710-435b-a526-688e6bf79d62', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000146A0493BA0>]}
+[0m23:52:36.609439 [info ] [MainThread]: 
+[0m23:52:36.610071 [info ] [MainThread]: Concurrency: 4 threads (target='dev')
+[0m23:52:36.610642 [info ] [MainThread]: 
+[0m23:52:36.611730 [debug] [MainThread]: Acquiring new duckdb connection 'master'
+[0m23:52:36.617328 [debug] [ThreadPool]: Acquiring new duckdb connection 'list_clove_main'
+[0m23:52:41.905475 [debug] [ThreadPool]: Using duckdb connection "list_clove_main"
+[0m23:52:41.905974 [debug] [ThreadPool]: On list_clove_main: BEGIN
+[0m23:52:41.906386 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m23:52:42.033483 [debug] [ThreadPool]: SQL status: OK in 0.127 seconds
+[0m23:52:42.033850 [debug] [ThreadPool]: Using duckdb connection "list_clove_main"
+[0m23:52:42.034077 [debug] [ThreadPool]: On list_clove_main: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "clove_imports", "target_name": "dev", "connection_name": "list_clove_main"} */
+select
+      'clove' as database,
+      table_name as name,
+      table_schema as schema,
+      CASE table_type
+        WHEN 'BASE TABLE' THEN 'table'
+        WHEN 'VIEW' THEN 'view'
+        WHEN 'LOCAL TEMPORARY' THEN 'table'
+        END as type
+    from system.information_schema.tables
+    where lower(table_schema) = 'main'
+    and lower(table_catalog) = 'clove'
+  
+[0m23:52:42.059235 [debug] [ThreadPool]: SQL status: OK in 0.025 seconds
+[0m23:52:42.062289 [debug] [ThreadPool]: On list_clove_main: ROLLBACK
+[0m23:52:42.063050 [debug] [ThreadPool]: On list_clove_main: Close
+[0m23:52:42.064995 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': 'e4725103-e710-435b-a526-688e6bf79d62', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000146A002FE90>]}
+[0m23:52:42.072526 [debug] [Thread-1 (]: Began running node seed.clove_imports.cloves_world_imports_qty_2016_2026
+[0m23:52:42.073475 [debug] [Thread-1 (]: Acquiring new duckdb connection 'seed.clove_imports.cloves_world_imports_qty_2016_2026'
+[0m23:52:42.073750 [debug] [Thread-1 (]: Began compiling node seed.clove_imports.cloves_world_imports_qty_2016_2026
+[0m23:52:42.077644 [debug] [Thread-1 (]: Began executing node seed.clove_imports.cloves_world_imports_qty_2016_2026
+[0m23:52:42.078208 [debug] [Thread-1 (]: Finished running node seed.clove_imports.cloves_world_imports_qty_2016_2026
+[0m23:52:42.072984 [debug] [Thread-2 (]: Began running node seed.clove_imports.cloves_world_imports_values_2016_2026
+[0m23:52:42.078897 [debug] [Thread-2 (]: Acquiring new duckdb connection 'seed.clove_imports.cloves_world_imports_values_2016_2026'
+[0m23:52:42.079409 [debug] [Thread-2 (]: Began compiling node seed.clove_imports.cloves_world_imports_values_2016_2026
+[0m23:52:42.080105 [debug] [Thread-2 (]: Began executing node seed.clove_imports.cloves_world_imports_values_2016_2026
+[0m23:52:42.080600 [debug] [Thread-2 (]: Finished running node seed.clove_imports.cloves_world_imports_values_2016_2026
+[0m23:52:42.080891 [debug] [Thread-3 (]: Began running node model.clove_imports.stg_trademap__clove_import_qty
+[0m23:52:42.081201 [debug] [Thread-3 (]: Acquiring new duckdb connection 'model.clove_imports.stg_trademap__clove_import_qty'
+[0m23:52:42.081413 [debug] [Thread-3 (]: Began compiling node model.clove_imports.stg_trademap__clove_import_qty
+[0m23:52:42.083002 [debug] [Thread-3 (]: Writing injected SQL for node "model.clove_imports.stg_trademap__clove_import_qty"
+[0m23:52:42.083416 [debug] [Thread-4 (]: Began running node model.clove_imports.stg_trademap__clove_import_values
+[0m23:52:42.083808 [debug] [Thread-4 (]: Acquiring new duckdb connection 'model.clove_imports.stg_trademap__clove_import_values'
+[0m23:52:42.084093 [debug] [Thread-4 (]: Began compiling node model.clove_imports.stg_trademap__clove_import_values
+[0m23:52:42.085569 [debug] [Thread-4 (]: Writing injected SQL for node "model.clove_imports.stg_trademap__clove_import_values"
+[0m23:52:42.086652 [debug] [Thread-3 (]: Began executing node model.clove_imports.stg_trademap__clove_import_qty
+[0m23:52:42.088128 [debug] [Thread-3 (]: Finished running node model.clove_imports.stg_trademap__clove_import_qty
+[0m23:52:42.087426 [debug] [Thread-4 (]: Began executing node model.clove_imports.stg_trademap__clove_import_values
+[0m23:52:42.088735 [debug] [Thread-4 (]: Finished running node model.clove_imports.stg_trademap__clove_import_values
+[0m23:52:42.089633 [debug] [Thread-1 (]: Began running node model.clove_imports.int_clove_imports_joined
+[0m23:52:42.089975 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly seed.clove_imports.cloves_world_imports_qty_2016_2026, now model.clove_imports.int_clove_imports_joined)
+[0m23:52:42.090228 [debug] [Thread-1 (]: Began compiling node model.clove_imports.int_clove_imports_joined
+[0m23:52:42.091976 [debug] [Thread-1 (]: Writing injected SQL for node "model.clove_imports.int_clove_imports_joined"
+[0m23:52:42.092954 [debug] [Thread-1 (]: Began executing node model.clove_imports.int_clove_imports_joined
+[0m23:52:42.093617 [debug] [Thread-1 (]: Finished running node model.clove_imports.int_clove_imports_joined
+[0m23:52:42.094194 [debug] [Thread-2 (]: Began running node model.clove_imports.fct_clove_price_per_kg
+[0m23:52:42.094565 [debug] [Thread-2 (]: Re-using an available connection from the pool (formerly seed.clove_imports.cloves_world_imports_values_2016_2026, now model.clove_imports.fct_clove_price_per_kg)
+[0m23:52:42.094829 [debug] [Thread-2 (]: Began compiling node model.clove_imports.fct_clove_price_per_kg
+[0m23:52:42.097647 [debug] [Thread-2 (]: Writing injected SQL for node "model.clove_imports.fct_clove_price_per_kg"
+[0m23:52:42.098995 [debug] [Thread-2 (]: Began executing node model.clove_imports.fct_clove_price_per_kg
+[0m23:52:42.099719 [debug] [Thread-2 (]: Finished running node model.clove_imports.fct_clove_price_per_kg
+[0m23:52:42.100538 [debug] [Thread-2 (]: Began running node test.clove_imports.not_null_fct_clove_price_per_kg_price_usd_per_kg.20fbe7f70a
+[0m23:52:42.100976 [debug] [Thread-2 (]: Re-using an available connection from the pool (formerly model.clove_imports.fct_clove_price_per_kg, now test.clove_imports.not_null_fct_clove_price_per_kg_price_usd_per_kg.20fbe7f70a)
+[0m23:52:42.101289 [debug] [Thread-2 (]: Began compiling node test.clove_imports.not_null_fct_clove_price_per_kg_price_usd_per_kg.20fbe7f70a
+[0m23:52:42.107732 [debug] [Thread-4 (]: Began running node test.clove_imports.assert_price_per_kg_is_realistic
+[0m23:52:42.108216 [debug] [Thread-4 (]: Re-using an available connection from the pool (formerly model.clove_imports.stg_trademap__clove_import_values, now test.clove_imports.assert_price_per_kg_is_realistic)
+[0m23:52:42.108517 [debug] [Thread-4 (]: Began compiling node test.clove_imports.assert_price_per_kg_is_realistic
+[0m23:52:42.110026 [debug] [Thread-4 (]: Writing injected SQL for node "test.clove_imports.assert_price_per_kg_is_realistic"
+[0m23:52:42.110560 [debug] [Thread-3 (]: Began running node test.clove_imports.accepted_values_fct_clove_price_per_kg_year__False__2016__2017__2018__2019__2020__2021__2022__2023__2024__2025__2026.39bb7ac2a6
+[0m23:52:42.114053 [debug] [Thread-3 (]: Re-using an available connection from the pool (formerly model.clove_imports.stg_trademap__clove_import_qty, now test.clove_imports.accepted_values_fct_clove_price_per_kg_year__False__2016__2017__2018__2019__2020__2021__2022__2023__2024__2025__2026.39bb7ac2a6)
+[0m23:52:42.114343 [debug] [Thread-3 (]: Began compiling node test.clove_imports.accepted_values_fct_clove_price_per_kg_year__False__2016__2017__2018__2019__2020__2021__2022__2023__2024__2025__2026.39bb7ac2a6
+[0m23:52:42.118666 [debug] [Thread-3 (]: Writing injected SQL for node "test.clove_imports.accepted_values_fct_clove_price_per_kg_year__False__2016__2017__2018__2019__2020__2021__2022__2023__2024__2025__2026.39bb7ac2a6"
+[0m23:52:42.113621 [debug] [Thread-2 (]: Writing injected SQL for node "test.clove_imports.not_null_fct_clove_price_per_kg_price_usd_per_kg.20fbe7f70a"
+[0m23:52:42.119181 [debug] [Thread-1 (]: Began running node test.clove_imports.not_null_fct_clove_price_per_kg_country_month_id.0f2fd2c8bc
+[0m23:52:42.120379 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly model.clove_imports.int_clove_imports_joined, now test.clove_imports.not_null_fct_clove_price_per_kg_country_month_id.0f2fd2c8bc)
+[0m23:52:42.120717 [debug] [Thread-1 (]: Began compiling node test.clove_imports.not_null_fct_clove_price_per_kg_country_month_id.0f2fd2c8bc
+[0m23:52:42.125372 [debug] [Thread-1 (]: Writing injected SQL for node "test.clove_imports.not_null_fct_clove_price_per_kg_country_month_id.0f2fd2c8bc"
+[0m23:52:42.119874 [debug] [Thread-4 (]: Began executing node test.clove_imports.assert_price_per_kg_is_realistic
+[0m23:52:42.126617 [debug] [Thread-4 (]: Finished running node test.clove_imports.assert_price_per_kg_is_realistic
+[0m23:52:42.127510 [debug] [Thread-4 (]: Began running node test.clove_imports.unique_fct_clove_price_per_kg_country_month_id.cd943381bd
+[0m23:52:42.127847 [debug] [Thread-4 (]: Re-using an available connection from the pool (formerly test.clove_imports.assert_price_per_kg_is_realistic, now test.clove_imports.unique_fct_clove_price_per_kg_country_month_id.cd943381bd)
+[0m23:52:42.128075 [debug] [Thread-4 (]: Began compiling node test.clove_imports.unique_fct_clove_price_per_kg_country_month_id.cd943381bd
+[0m23:52:42.133878 [debug] [Thread-4 (]: Writing injected SQL for node "test.clove_imports.unique_fct_clove_price_per_kg_country_month_id.cd943381bd"
+[0m23:52:42.127066 [debug] [Thread-2 (]: Began executing node test.clove_imports.not_null_fct_clove_price_per_kg_price_usd_per_kg.20fbe7f70a
+[0m23:52:42.135080 [debug] [Thread-2 (]: Finished running node test.clove_imports.not_null_fct_clove_price_per_kg_price_usd_per_kg.20fbe7f70a
+[0m23:52:42.135654 [debug] [Thread-1 (]: Began executing node test.clove_imports.not_null_fct_clove_price_per_kg_country_month_id.0f2fd2c8bc
+[0m23:52:42.136218 [debug] [Thread-1 (]: Finished running node test.clove_imports.not_null_fct_clove_price_per_kg_country_month_id.0f2fd2c8bc
+[0m23:52:42.136557 [debug] [Thread-3 (]: Began executing node test.clove_imports.accepted_values_fct_clove_price_per_kg_year__False__2016__2017__2018__2019__2020__2021__2022__2023__2024__2025__2026.39bb7ac2a6
+[0m23:52:42.137323 [debug] [Thread-3 (]: Finished running node test.clove_imports.accepted_values_fct_clove_price_per_kg_year__False__2016__2017__2018__2019__2020__2021__2022__2023__2024__2025__2026.39bb7ac2a6
+[0m23:52:42.137788 [debug] [Thread-4 (]: Began executing node test.clove_imports.unique_fct_clove_price_per_kg_country_month_id.cd943381bd
+[0m23:52:42.138301 [debug] [Thread-4 (]: Finished running node test.clove_imports.unique_fct_clove_price_per_kg_country_month_id.cd943381bd
+[0m23:52:42.139532 [debug] [MainThread]: Connection 'master' was properly closed.
+[0m23:52:42.139811 [debug] [MainThread]: Connection 'list_clove_main' was properly closed.
+[0m23:52:42.139987 [debug] [MainThread]: Connection 'test.clove_imports.not_null_fct_clove_price_per_kg_country_month_id.0f2fd2c8bc' was properly closed.
+[0m23:52:42.140145 [debug] [MainThread]: Connection 'test.clove_imports.not_null_fct_clove_price_per_kg_price_usd_per_kg.20fbe7f70a' was properly closed.
+[0m23:52:42.140353 [debug] [MainThread]: Connection 'test.clove_imports.accepted_values_fct_clove_price_per_kg_year__False__2016__2017__2018__2019__2020__2021__2022__2023__2024__2025__2026.39bb7ac2a6' was properly closed.
+[0m23:52:42.140518 [debug] [MainThread]: Connection 'test.clove_imports.unique_fct_clove_price_per_kg_country_month_id.cd943381bd' was properly closed.
+[0m23:52:42.141747 [debug] [MainThread]: Command end result
+[0m23:52:42.240422 [debug] [MainThread]: Wrote artifact WritableManifest to C:\dev\repos\git\clove-imports-dbt\target\manifest.json
+[0m23:52:42.257076 [debug] [MainThread]: Wrote artifact SemanticManifest to C:\dev\repos\git\clove-imports-dbt\target\semantic_manifest.json
+[0m23:52:42.309263 [debug] [MainThread]: Wrote artifact OsiDocument to C:\dev\repos\git\clove-imports-dbt\target\osi_document.json
+[0m23:52:42.315924 [debug] [MainThread]: Wrote artifact RunExecutionResult to C:\dev\repos\git\clove-imports-dbt\target\run_results.json
+[0m23:52:42.570708 [debug] [MainThread]: Acquiring new duckdb connection 'generate_catalog'
+[0m23:52:42.571251 [info ] [MainThread]: Building catalog
+[0m23:52:42.585554 [debug] [ThreadPool]: Acquiring new duckdb connection 'clove.information_schema'
+[0m23:52:42.597500 [debug] [ThreadPool]: Using duckdb connection "clove.information_schema"
+[0m23:52:42.597962 [debug] [ThreadPool]: On clove.information_schema: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "clove_imports", "target_name": "dev", "connection_name": "clove.information_schema"} */
+
+    
+    with tables as (
+      select *
+    from (
+        select
+            t.database_name as table_database,
+            t.schema_name as table_schema,
+            t.table_name as table_name,
+            'BASE TABLE' as table_type,
+            t.comment as table_comment
+        from duckdb_tables() t
+        where upper(t.database_name) = upper('clove')
+
+        union all
+
+        select
+            v.database_name as table_database,
+            v.schema_name as table_schema,
+            v.view_name as table_name,
+            'VIEW' as table_type,
+            v.comment as table_comment
+        from duckdb_views() v
+        where upper(v.database_name) = upper('clove')
+    ) catalog_tables
+      
+        where (
+
+                (
+                    upper(table_schema) = upper('main')
+                    and upper(table_name) = upper('cloves_world_imports_values_2016_2026')
+                ) or 
+
+                (
+                    upper(table_schema) = upper('main')
+                    and upper(table_name) = upper('int_clove_imports_joined')
+                ) or 
+
+                (
+                    upper(table_schema) = upper('main')
+                    and upper(table_name) = upper('fct_clove_price_per_kg')
+                ) or 
+
+                (
+                    upper(table_schema) = upper('main')
+                    and upper(table_name) = upper('cloves_world_imports_qty_2016_2026')
+                ) or 
+
+                (
+                    upper(table_schema) = upper('main')
+                    and upper(table_name) = upper('stg_trademap__clove_import_values')
+                ) or 
+
+                (
+                    upper(table_schema) = upper('main')
+                    and upper(table_name) = upper('stg_trademap__clove_import_qty')
+                ))
+    
+    ),
+    columns as (
+      select *
+    from (
+        select
+            c.database_name as table_database,
+            c.schema_name as table_schema,
+            c.table_name as table_name,
+            c.column_name as column_name,
+            c.column_index as column_index,
+            c.data_type as column_type,
+            c.comment as column_comment
+        from duckdb_columns() c
+        where upper(c.database_name) = upper('clove')
+    ) catalog_columns
+      
+        where (
+
+                (
+                    upper(table_schema) = upper('main')
+                    and upper(table_name) = upper('cloves_world_imports_values_2016_2026')
+                ) or 
+
+                (
+                    upper(table_schema) = upper('main')
+                    and upper(table_name) = upper('int_clove_imports_joined')
+                ) or 
+
+                (
+                    upper(table_schema) = upper('main')
+                    and upper(table_name) = upper('fct_clove_price_per_kg')
+                ) or 
+
+                (
+                    upper(table_schema) = upper('main')
+                    and upper(table_name) = upper('cloves_world_imports_qty_2016_2026')
+                ) or 
+
+                (
+                    upper(table_schema) = upper('main')
+                    and upper(table_name) = upper('stg_trademap__clove_import_values')
+                ) or 
+
+                (
+                    upper(table_schema) = upper('main')
+                    and upper(table_name) = upper('stg_trademap__clove_import_qty')
+                ))
+    
+    )
+    select
+        tables.table_database,
+        tables.table_schema,
+        tables.table_name,
+        tables.table_type,
+        tables.table_comment,
+        columns.column_name,
+        columns.column_index,
+        columns.column_type,
+        columns.column_comment,
+        null as table_owner
+    from tables
+    join columns using (table_database, table_schema, table_name)
+    order by table_schema, table_name, column_index
+  
+  
+[0m23:52:42.598329 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m23:52:42.618779 [debug] [ThreadPool]: SQL status: OK in 0.020 seconds
+[0m23:52:42.629315 [debug] [ThreadPool]: On clove.information_schema: Close
+[0m23:52:42.656241 [debug] [MainThread]: Wrote artifact CatalogArtifact to C:\dev\repos\git\clove-imports-dbt\target\catalog.json
+[0m23:52:42.688423 [debug] [MainThread]: Wrote artifact WritableManifest to C:\dev\repos\git\clove-imports-dbt\target\manifest.json
+[0m23:52:42.690970 [debug] [MainThread]: Wrote artifact SemanticManifest to C:\dev\repos\git\clove-imports-dbt\target\semantic_manifest.json
+[0m23:52:42.693054 [debug] [MainThread]: Wrote artifact OsiDocument to C:\dev\repos\git\clove-imports-dbt\target\osi_document.json
+[0m23:52:42.693319 [info ] [MainThread]: Catalog written to C:\dev\repos\git\clove-imports-dbt\target\catalog.json
+[0m23:52:42.694059 [warn ] [MainThread]: [[33mWARNING[0m][DeprecationsSummary]: Deprecated functionality
+Summary of encountered deprecations:
+- MissingArgumentsPropertyInGenericTestDeprecation: 1 occurrence
+To see all deprecation instances instead of just the first occurrence of each,
+run command again with the `--show-all-deprecations` flag. You may also need to
+run with `--no-partial-parse` as some deprecations are only encountered during
+parsing.
+[0m23:52:42.695568 [debug] [MainThread]: Command `dbt docs generate` succeeded at 23:52:42.695417 after 11.24 seconds
+[0m23:52:42.695872 [debug] [MainThread]: Connection 'generate_catalog' was properly closed.
+[0m23:52:42.696065 [debug] [MainThread]: Connection 'clove.information_schema' was properly closed.
+[0m23:52:42.696302 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000146A1A3C890>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000146A028AFD0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000146A1A644B0>]}
+[0m23:52:42.696578 [debug] [MainThread]: Flushing usage events
+[0m23:52:44.195727 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m23:55:31.960193 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000224381263C0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000022435D14CD0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002243AAD39D0>]}
+
+
+============================== 23:55:31.965081 | ac1d79e5-70f4-42d3-9747-1acaf48b1983 ==============================
+[0m23:55:31.965081 [info ] [MainThread]: Running with dbt=1.12.8
+[0m23:55:31.965812 [debug] [MainThread]: running dbt with arguments {'maximum_seed_size_mib': '1', 'no_print': 'None', 'version_check': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'target_path': 'None', 'static_parser': 'True', 'printer_width': '80', 'write_json': 'True', 'empty': 'None', 'log_cache_events': 'False', 'introspect': 'True', 'cache_selected_only': 'False', 'log_format': 'default', 'debug': 'False', 'fail_fast': 'False', 'partial_parse': 'True', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'profiles_dir': 'C:\\dev\\repos\\git\\clove-imports-dbt', 'use_colors': 'True', 'hints_enabled': 'True', 'indirect_selection': 'eager', 'use_experimental_parser': 'False', 'invocation_command': 'dbt ls --resource-type test', 'log_path': 'C:\\dev\\repos\\git\\clove-imports-dbt\\logs'}
+[0m23:55:32.236752 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': 'ac1d79e5-70f4-42d3-9747-1acaf48b1983', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002243ADD9CD0>]}
+[0m23:55:32.290667 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': 'ac1d79e5-70f4-42d3-9747-1acaf48b1983', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002243ACFFF00>]}
+[0m23:55:32.293868 [info ] [MainThread]: Registered adapter: duckdb=1.11.1
+[0m23:55:32.453852 [debug] [MainThread]: checksum: 37efc8d4d0c8de051bcaabc664052e58e873dde90f2dff03b7fd96337b590fd7, vars: {}, profile: clove_imports, target: dev, version: 1.12.8
+[0m23:55:32.609753 [debug] [MainThread]: Partial parsing enabled: 0 files deleted, 0 files added, 2 files changed.
+[0m23:55:32.610401 [debug] [MainThread]: Partial parsing: updated file: clove_imports://models\staging\_staging.yml
+[0m23:55:32.610853 [debug] [MainThread]: Partial parsing: updated file: clove_imports://models\marts\_marts.yml
+[0m23:55:33.047625 [warn ] [MainThread]: [[33mWARNING[0m][MissingArgumentsPropertyInGenericTestDeprecation]: Deprecated
+functionality
+Found top-level arguments to test `accepted_values` defined on
+'stg_trademap__clove_import_qty' in package 'clove_imports'
+(models\staging\_staging.yml). Arguments to generic tests should be nested under
+the `arguments` property.
+[0m23:55:33.048558 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'deprecation', 'label': 'ac1d79e5-70f4-42d3-9747-1acaf48b1983', 'property_': 'warn', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002243B8D0450>]}
+[0m23:55:33.139862 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'load_project', 'label': 'ac1d79e5-70f4-42d3-9747-1acaf48b1983', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002243B9228A0>]}
+[0m23:55:33.227639 [debug] [MainThread]: Wrote artifact WritableManifest to C:\dev\repos\git\clove-imports-dbt\target\manifest.json
+[0m23:55:33.229982 [debug] [MainThread]: Wrote artifact SemanticManifest to C:\dev\repos\git\clove-imports-dbt\target\semantic_manifest.json
+[0m23:55:33.264733 [debug] [MainThread]: Wrote artifact OsiDocument to C:\dev\repos\git\clove-imports-dbt\target\osi_document.json
+[0m23:55:33.301311 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'resource_counts', 'label': 'ac1d79e5-70f4-42d3-9747-1acaf48b1983', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002243BA96190>]}
+[0m23:55:33.301740 [info ] [MainThread]: Found 2 seeds, 4 models, 10 data tests, 514 macros
+[0m23:55:33.302271 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': 'ac1d79e5-70f4-42d3-9747-1acaf48b1983', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002243BAEC460>]}
+[0m23:55:33.303047 [info ] [MainThread]: clove_imports.marts.accepted_values_fct_clove_price_per_kg_year__False__2016__2017__2018__2019__2020__2021__2022__2023__2024__2025__2026
+[0m23:55:33.303632 [info ] [MainThread]: clove_imports.staging.accepted_values_stg_trademap__clove_import_qty_quantity_unit__Kilograms
+[0m23:55:33.304194 [info ] [MainThread]: clove_imports.assert_price_per_kg_is_realistic
+[0m23:55:33.304697 [info ] [MainThread]: clove_imports.marts.not_null_fct_clove_price_per_kg_country_month_id
+[0m23:55:33.305203 [info ] [MainThread]: clove_imports.marts.not_null_fct_clove_price_per_kg_price_usd_per_kg
+[0m23:55:33.305541 [info ] [MainThread]: clove_imports.staging.not_null_stg_trademap__clove_import_qty_country_code
+[0m23:55:33.305883 [info ] [MainThread]: clove_imports.staging.not_null_stg_trademap__clove_import_qty_period_month
+[0m23:55:33.306210 [info ] [MainThread]: clove_imports.staging.not_null_stg_trademap__clove_import_values_country_code
+[0m23:55:33.306718 [info ] [MainThread]: clove_imports.staging.not_null_stg_trademap__clove_import_values_period_month
+[0m23:55:33.307012 [info ] [MainThread]: clove_imports.marts.unique_fct_clove_price_per_kg_country_month_id
+[0m23:55:33.307522 [warn ] [MainThread]: [[33mWARNING[0m][DeprecationsSummary]: Deprecated functionality
+Summary of encountered deprecations:
+- MissingArgumentsPropertyInGenericTestDeprecation: 2 occurrences
+To see all deprecation instances instead of just the first occurrence of each,
+run command again with the `--show-all-deprecations` flag. You may also need to
+run with `--no-partial-parse` as some deprecations are only encountered during
+parsing.
+[0m23:55:33.308277 [debug] [MainThread]: Command `dbt ls` succeeded at 23:55:33.308198 after 1.51 seconds
+[0m23:55:33.308512 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002243BA3B590>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002243BB4D2E0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002243BB4D4F0>]}
+[0m23:55:33.308736 [debug] [MainThread]: Flushing usage events
+[0m23:55:34.585191 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m23:57:35.164029 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001BD22A863C0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001BD20684CD0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001BD254339D0>]}
+
+
+============================== 23:57:35.170313 | 05be3fb1-3b42-48e9-bca2-bed7a2c33741 ==============================
+[0m23:57:35.170313 [info ] [MainThread]: Running with dbt=1.12.8
+[0m23:57:35.171000 [debug] [MainThread]: running dbt with arguments {'version_check': 'True', 'no_print': 'None', 'maximum_seed_size_mib': '1', 'target_path': 'None', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'static_parser': 'True', 'printer_width': '80', 'write_json': 'True', 'empty': 'None', 'log_cache_events': 'False', 'introspect': 'True', 'cache_selected_only': 'False', 'fail_fast': 'False', 'debug': 'False', 'log_format': 'default', 'profiles_dir': 'C:\\dev\\repos\\git\\clove-imports-dbt', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'partial_parse': 'True', 'indirect_selection': 'eager', 'hints_enabled': 'True', 'invocation_command': 'dbt ls --resource-type test', 'use_experimental_parser': 'False', 'use_colors': 'True', 'log_path': 'C:\\dev\\repos\\git\\clove-imports-dbt\\logs'}
+[0m23:57:35.432418 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': '05be3fb1-3b42-48e9-bca2-bed7a2c33741', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001BD25759CD0>]}
+[0m23:57:35.495933 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': '05be3fb1-3b42-48e9-bca2-bed7a2c33741', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001BD2564FF00>]}
+[0m23:57:35.500801 [info ] [MainThread]: Registered adapter: duckdb=1.11.1
+[0m23:57:35.645044 [debug] [MainThread]: checksum: 37efc8d4d0c8de051bcaabc664052e58e873dde90f2dff03b7fd96337b590fd7, vars: {}, profile: clove_imports, target: dev, version: 1.12.8
+[0m23:57:35.802267 [debug] [MainThread]: Partial parsing enabled: 0 files deleted, 0 files added, 2 files changed.
+[0m23:57:35.802891 [debug] [MainThread]: Partial parsing: updated file: clove_imports://models\staging\_staging.yml
+[0m23:57:35.803263 [debug] [MainThread]: Partial parsing: updated file: clove_imports://models\marts\_marts.yml
+[0m23:57:36.317809 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'load_project', 'label': '05be3fb1-3b42-48e9-bca2-bed7a2c33741', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001BD260C9250>]}
+[0m23:57:36.408189 [debug] [MainThread]: Wrote artifact WritableManifest to C:\dev\repos\git\clove-imports-dbt\target\manifest.json
+[0m23:57:36.410717 [debug] [MainThread]: Wrote artifact SemanticManifest to C:\dev\repos\git\clove-imports-dbt\target\semantic_manifest.json
+[0m23:57:36.447953 [debug] [MainThread]: Wrote artifact OsiDocument to C:\dev\repos\git\clove-imports-dbt\target\osi_document.json
+[0m23:57:36.479144 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'resource_counts', 'label': '05be3fb1-3b42-48e9-bca2-bed7a2c33741', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001BD263DFA70>]}
+[0m23:57:36.479552 [info ] [MainThread]: Found 2 seeds, 4 models, 10 data tests, 514 macros
+[0m23:57:36.480011 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': '05be3fb1-3b42-48e9-bca2-bed7a2c33741', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001BD2646CD70>]}
+[0m23:57:36.480777 [info ] [MainThread]: clove_imports.marts.accepted_values_fct_clove_price_per_kg_year__False__2016__2017__2018__2019__2020__2021__2022__2023__2024__2025__2026
+[0m23:57:36.481235 [info ] [MainThread]: clove_imports.staging.accepted_values_stg_trademap__clove_import_qty_quantity_unit__Kilograms
+[0m23:57:36.481643 [info ] [MainThread]: clove_imports.assert_price_per_kg_is_realistic
+[0m23:57:36.482080 [info ] [MainThread]: clove_imports.marts.not_null_fct_clove_price_per_kg_country_month_id
+[0m23:57:36.482448 [info ] [MainThread]: clove_imports.marts.not_null_fct_clove_price_per_kg_price_usd_per_kg
+[0m23:57:36.482858 [info ] [MainThread]: clove_imports.staging.not_null_stg_trademap__clove_import_qty_country_code
+[0m23:57:36.483185 [info ] [MainThread]: clove_imports.staging.not_null_stg_trademap__clove_import_qty_period_month
+[0m23:57:36.483508 [info ] [MainThread]: clove_imports.staging.not_null_stg_trademap__clove_import_values_country_code
+[0m23:57:36.483883 [info ] [MainThread]: clove_imports.staging.not_null_stg_trademap__clove_import_values_period_month
+[0m23:57:36.484300 [info ] [MainThread]: clove_imports.marts.unique_fct_clove_price_per_kg_country_month_id
+[0m23:57:36.484965 [debug] [MainThread]: Command `dbt ls` succeeded at 23:57:36.484875 after 1.50 seconds
+[0m23:57:36.485216 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001BD25292EA0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001BD2639F7D0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001BD2639F290>]}
+[0m23:57:36.485448 [debug] [MainThread]: Flushing usage events
+[0m23:57:37.730152 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m23:57:42.716648 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000020311C563C0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002030F854CD0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000020314673890>]}
+
+
+============================== 23:57:42.721799 | c32c641e-dbc5-4d44-8420-3812260d2800 ==============================
+[0m23:57:42.721799 [info ] [MainThread]: Running with dbt=1.12.8
+[0m23:57:42.722887 [debug] [MainThread]: running dbt with arguments {'static_parser': 'True', 'no_print': 'None', 'maximum_seed_size_mib': '1', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'target_path': 'None', 'version_check': 'True', 'printer_width': '80', 'write_json': 'True', 'empty': 'None', 'log_cache_events': 'False', 'introspect': 'True', 'cache_selected_only': 'False', 'fail_fast': 'False', 'debug': 'False', 'log_format': 'default', 'profiles_dir': 'C:\\dev\\repos\\git\\clove-imports-dbt', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'partial_parse': 'True', 'use_colors': 'True', 'hints_enabled': 'True', 'indirect_selection': 'eager', 'use_experimental_parser': 'False', 'invocation_command': 'dbt docs generate', 'log_path': 'C:\\dev\\repos\\git\\clove-imports-dbt\\logs'}
+[0m23:57:42.985450 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': 'c32c641e-dbc5-4d44-8420-3812260d2800', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000203148D7A80>]}
+[0m23:57:43.038980 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': 'c32c641e-dbc5-4d44-8420-3812260d2800', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000203145F3130>]}
+[0m23:57:43.041738 [info ] [MainThread]: Registered adapter: duckdb=1.11.1
+[0m23:57:43.196870 [debug] [MainThread]: checksum: 37efc8d4d0c8de051bcaabc664052e58e873dde90f2dff03b7fd96337b590fd7, vars: {}, profile: clove_imports, target: dev, version: 1.12.8
+[0m23:57:43.345822 [debug] [MainThread]: Partial parsing enabled: 0 files deleted, 0 files added, 0 files changed.
+[0m23:57:43.346145 [debug] [MainThread]: Nothing changed, skipping partial parsing.
+[0m23:57:43.346336 [debug] [MainThread]: Partial parsing enabled, no changes found, skipping parsing
+[0m23:57:43.354655 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'load_project', 'label': 'c32c641e-dbc5-4d44-8420-3812260d2800', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000020315091550>]}
+[0m23:57:43.409798 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'resource_counts', 'label': 'c32c641e-dbc5-4d44-8420-3812260d2800', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002031511BF20>]}
+[0m23:57:43.410291 [info ] [MainThread]: Found 2 seeds, 4 models, 10 data tests, 514 macros
+[0m23:57:43.410940 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': 'c32c641e-dbc5-4d44-8420-3812260d2800', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002031516C210>]}
+[0m23:57:43.413205 [info ] [MainThread]: 
+[0m23:57:43.413779 [info ] [MainThread]: Concurrency: 4 threads (target='dev')
+[0m23:57:43.414156 [info ] [MainThread]: 
+[0m23:57:43.414722 [debug] [MainThread]: Acquiring new duckdb connection 'master'
+[0m23:57:43.420330 [debug] [ThreadPool]: Acquiring new duckdb connection 'list_clove_main'
+[0m23:57:43.471844 [debug] [ThreadPool]: Using duckdb connection "list_clove_main"
+[0m23:57:43.472243 [debug] [ThreadPool]: On list_clove_main: BEGIN
+[0m23:57:43.472480 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m23:57:43.510397 [debug] [ThreadPool]: SQL status: OK in 0.038 seconds
+[0m23:57:43.510811 [debug] [ThreadPool]: Using duckdb connection "list_clove_main"
+[0m23:57:43.511062 [debug] [ThreadPool]: On list_clove_main: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "clove_imports", "target_name": "dev", "connection_name": "list_clove_main"} */
+select
+      'clove' as database,
+      table_name as name,
+      table_schema as schema,
+      CASE table_type
+        WHEN 'BASE TABLE' THEN 'table'
+        WHEN 'VIEW' THEN 'view'
+        WHEN 'LOCAL TEMPORARY' THEN 'table'
+        END as type
+    from system.information_schema.tables
+    where lower(table_schema) = 'main'
+    and lower(table_catalog) = 'clove'
+  
+[0m23:57:43.518456 [debug] [ThreadPool]: SQL status: OK in 0.007 seconds
+[0m23:57:43.520255 [debug] [ThreadPool]: On list_clove_main: ROLLBACK
+[0m23:57:43.520892 [debug] [ThreadPool]: On list_clove_main: Close
+[0m23:57:43.522408 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': 'c32c641e-dbc5-4d44-8420-3812260d2800', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000203153F4C80>]}
+[0m23:57:43.527479 [debug] [Thread-1 (]: Began running node seed.clove_imports.cloves_world_imports_qty_2016_2026
+[0m23:57:43.527965 [debug] [Thread-1 (]: Acquiring new duckdb connection 'seed.clove_imports.cloves_world_imports_qty_2016_2026'
+[0m23:57:43.528252 [debug] [Thread-1 (]: Began compiling node seed.clove_imports.cloves_world_imports_qty_2016_2026
+[0m23:57:43.532407 [debug] [Thread-1 (]: Began executing node seed.clove_imports.cloves_world_imports_qty_2016_2026
+[0m23:57:43.533199 [debug] [Thread-1 (]: Finished running node seed.clove_imports.cloves_world_imports_qty_2016_2026
+[0m23:57:43.533632 [debug] [Thread-2 (]: Began running node seed.clove_imports.cloves_world_imports_values_2016_2026
+[0m23:57:43.534022 [debug] [Thread-2 (]: Acquiring new duckdb connection 'seed.clove_imports.cloves_world_imports_values_2016_2026'
+[0m23:57:43.534342 [debug] [Thread-2 (]: Began compiling node seed.clove_imports.cloves_world_imports_values_2016_2026
+[0m23:57:43.535075 [debug] [Thread-2 (]: Began executing node seed.clove_imports.cloves_world_imports_values_2016_2026
+[0m23:57:43.535967 [debug] [Thread-2 (]: Finished running node seed.clove_imports.cloves_world_imports_values_2016_2026
+[0m23:57:43.535398 [debug] [Thread-3 (]: Began running node model.clove_imports.stg_trademap__clove_import_qty
+[0m23:57:43.536414 [debug] [Thread-3 (]: Acquiring new duckdb connection 'model.clove_imports.stg_trademap__clove_import_qty'
+[0m23:57:43.536732 [debug] [Thread-3 (]: Began compiling node model.clove_imports.stg_trademap__clove_import_qty
+[0m23:57:43.538379 [debug] [Thread-3 (]: Writing injected SQL for node "model.clove_imports.stg_trademap__clove_import_qty"
+[0m23:57:43.538795 [debug] [Thread-4 (]: Began running node model.clove_imports.stg_trademap__clove_import_values
+[0m23:57:43.539157 [debug] [Thread-4 (]: Acquiring new duckdb connection 'model.clove_imports.stg_trademap__clove_import_values'
+[0m23:57:43.539388 [debug] [Thread-4 (]: Began compiling node model.clove_imports.stg_trademap__clove_import_values
+[0m23:57:43.540745 [debug] [Thread-4 (]: Writing injected SQL for node "model.clove_imports.stg_trademap__clove_import_values"
+[0m23:57:43.541212 [debug] [Thread-3 (]: Began executing node model.clove_imports.stg_trademap__clove_import_qty
+[0m23:57:43.541707 [debug] [Thread-3 (]: Finished running node model.clove_imports.stg_trademap__clove_import_qty
+[0m23:57:43.542230 [debug] [Thread-1 (]: Began running node test.clove_imports.accepted_values_stg_trademap__clove_import_qty_quantity_unit__Kilograms.61c94eedf0
+[0m23:57:43.543119 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly seed.clove_imports.cloves_world_imports_qty_2016_2026, now test.clove_imports.accepted_values_stg_trademap__clove_import_qty_quantity_unit__Kilograms.61c94eedf0)
+[0m23:57:43.543376 [debug] [Thread-1 (]: Began compiling node test.clove_imports.accepted_values_stg_trademap__clove_import_qty_quantity_unit__Kilograms.61c94eedf0
+[0m23:57:43.557526 [debug] [Thread-1 (]: Writing injected SQL for node "test.clove_imports.accepted_values_stg_trademap__clove_import_qty_quantity_unit__Kilograms.61c94eedf0"
+[0m23:57:43.558076 [debug] [Thread-4 (]: Began executing node model.clove_imports.stg_trademap__clove_import_values
+[0m23:57:43.542511 [debug] [Thread-3 (]: Began running node test.clove_imports.not_null_stg_trademap__clove_import_qty_period_month.303843b2e0
+[0m23:57:43.542779 [debug] [Thread-2 (]: Began running node test.clove_imports.not_null_stg_trademap__clove_import_qty_country_code.bbca1b1061
+[0m23:57:43.560122 [debug] [Thread-2 (]: Re-using an available connection from the pool (formerly seed.clove_imports.cloves_world_imports_values_2016_2026, now test.clove_imports.not_null_stg_trademap__clove_import_qty_country_code.bbca1b1061)
+[0m23:57:43.560507 [debug] [Thread-2 (]: Began compiling node test.clove_imports.not_null_stg_trademap__clove_import_qty_country_code.bbca1b1061
+[0m23:57:43.559253 [debug] [Thread-4 (]: Finished running node model.clove_imports.stg_trademap__clove_import_values
+[0m23:57:43.569016 [debug] [Thread-2 (]: Writing injected SQL for node "test.clove_imports.not_null_stg_trademap__clove_import_qty_country_code.bbca1b1061"
+[0m23:57:43.559700 [debug] [Thread-3 (]: Re-using an available connection from the pool (formerly model.clove_imports.stg_trademap__clove_import_qty, now test.clove_imports.not_null_stg_trademap__clove_import_qty_period_month.303843b2e0)
+[0m23:57:43.570101 [debug] [Thread-3 (]: Began compiling node test.clove_imports.not_null_stg_trademap__clove_import_qty_period_month.303843b2e0
+[0m23:57:43.575482 [debug] [Thread-3 (]: Writing injected SQL for node "test.clove_imports.not_null_stg_trademap__clove_import_qty_period_month.303843b2e0"
+[0m23:57:43.571198 [debug] [Thread-1 (]: Began executing node test.clove_imports.accepted_values_stg_trademap__clove_import_qty_quantity_unit__Kilograms.61c94eedf0
+[0m23:57:43.570896 [debug] [Thread-4 (]: Began running node model.clove_imports.int_clove_imports_joined
+[0m23:57:43.577298 [debug] [Thread-4 (]: Re-using an available connection from the pool (formerly model.clove_imports.stg_trademap__clove_import_values, now model.clove_imports.int_clove_imports_joined)
+[0m23:57:43.577688 [debug] [Thread-4 (]: Began compiling node model.clove_imports.int_clove_imports_joined
+[0m23:57:43.579452 [debug] [Thread-4 (]: Writing injected SQL for node "model.clove_imports.int_clove_imports_joined"
+[0m23:57:43.580285 [debug] [Thread-2 (]: Began executing node test.clove_imports.not_null_stg_trademap__clove_import_qty_country_code.bbca1b1061
+[0m23:57:43.576261 [debug] [Thread-1 (]: Finished running node test.clove_imports.accepted_values_stg_trademap__clove_import_qty_quantity_unit__Kilograms.61c94eedf0
+[0m23:57:43.582589 [debug] [Thread-1 (]: Began running node test.clove_imports.not_null_stg_trademap__clove_import_values_country_code.5b336ffcbe
+[0m23:57:43.583477 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly test.clove_imports.accepted_values_stg_trademap__clove_import_qty_quantity_unit__Kilograms.61c94eedf0, now test.clove_imports.not_null_stg_trademap__clove_import_values_country_code.5b336ffcbe)
+[0m23:57:43.581914 [debug] [Thread-2 (]: Finished running node test.clove_imports.not_null_stg_trademap__clove_import_qty_country_code.bbca1b1061
+[0m23:57:43.584319 [debug] [Thread-2 (]: Began running node test.clove_imports.not_null_stg_trademap__clove_import_values_period_month.0c3307328e
+[0m23:57:43.584658 [debug] [Thread-2 (]: Re-using an available connection from the pool (formerly test.clove_imports.not_null_stg_trademap__clove_import_qty_country_code.bbca1b1061, now test.clove_imports.not_null_stg_trademap__clove_import_values_period_month.0c3307328e)
+[0m23:57:43.583141 [debug] [Thread-4 (]: Began executing node model.clove_imports.int_clove_imports_joined
+[0m23:57:43.583742 [debug] [Thread-1 (]: Began compiling node test.clove_imports.not_null_stg_trademap__clove_import_values_country_code.5b336ffcbe
+[0m23:57:43.583989 [debug] [Thread-3 (]: Began executing node test.clove_imports.not_null_stg_trademap__clove_import_qty_period_month.303843b2e0
+[0m23:57:43.584953 [debug] [Thread-2 (]: Began compiling node test.clove_imports.not_null_stg_trademap__clove_import_values_period_month.0c3307328e
+[0m23:57:43.585404 [debug] [Thread-4 (]: Finished running node model.clove_imports.int_clove_imports_joined
+[0m23:57:43.589855 [debug] [Thread-1 (]: Writing injected SQL for node "test.clove_imports.not_null_stg_trademap__clove_import_values_country_code.5b336ffcbe"
+[0m23:57:43.590466 [debug] [Thread-3 (]: Finished running node test.clove_imports.not_null_stg_trademap__clove_import_qty_period_month.303843b2e0
+[0m23:57:43.594620 [debug] [Thread-2 (]: Writing injected SQL for node "test.clove_imports.not_null_stg_trademap__clove_import_values_period_month.0c3307328e"
+[0m23:57:43.595907 [debug] [Thread-4 (]: Began running node model.clove_imports.fct_clove_price_per_kg
+[0m23:57:43.597364 [debug] [Thread-4 (]: Re-using an available connection from the pool (formerly model.clove_imports.int_clove_imports_joined, now model.clove_imports.fct_clove_price_per_kg)
+[0m23:57:43.598606 [debug] [Thread-4 (]: Began compiling node model.clove_imports.fct_clove_price_per_kg
+[0m23:57:43.600338 [debug] [Thread-4 (]: Writing injected SQL for node "model.clove_imports.fct_clove_price_per_kg"
+[0m23:57:43.600700 [debug] [Thread-2 (]: Began executing node test.clove_imports.not_null_stg_trademap__clove_import_values_period_month.0c3307328e
+[0m23:57:43.601202 [debug] [Thread-2 (]: Finished running node test.clove_imports.not_null_stg_trademap__clove_import_values_period_month.0c3307328e
+[0m23:57:43.598324 [debug] [Thread-1 (]: Began executing node test.clove_imports.not_null_stg_trademap__clove_import_values_country_code.5b336ffcbe
+[0m23:57:43.603075 [debug] [Thread-1 (]: Finished running node test.clove_imports.not_null_stg_trademap__clove_import_values_country_code.5b336ffcbe
+[0m23:57:43.603692 [debug] [Thread-4 (]: Began executing node model.clove_imports.fct_clove_price_per_kg
+[0m23:57:43.604155 [debug] [Thread-4 (]: Finished running node model.clove_imports.fct_clove_price_per_kg
+[0m23:57:43.604921 [debug] [Thread-4 (]: Began running node test.clove_imports.not_null_fct_clove_price_per_kg_price_usd_per_kg.20fbe7f70a
+[0m23:57:43.606616 [debug] [Thread-4 (]: Re-using an available connection from the pool (formerly model.clove_imports.fct_clove_price_per_kg, now test.clove_imports.not_null_fct_clove_price_per_kg_price_usd_per_kg.20fbe7f70a)
+[0m23:57:43.606932 [debug] [Thread-4 (]: Began compiling node test.clove_imports.not_null_fct_clove_price_per_kg_price_usd_per_kg.20fbe7f70a
+[0m23:57:43.612190 [debug] [Thread-4 (]: Writing injected SQL for node "test.clove_imports.not_null_fct_clove_price_per_kg_price_usd_per_kg.20fbe7f70a"
+[0m23:57:43.605430 [debug] [Thread-3 (]: Began running node test.clove_imports.accepted_values_fct_clove_price_per_kg_year__False__2016__2017__2018__2019__2020__2021__2022__2023__2024__2025__2026.39bb7ac2a6
+[0m23:57:43.605724 [debug] [Thread-2 (]: Began running node test.clove_imports.assert_price_per_kg_is_realistic
+[0m23:57:43.605993 [debug] [Thread-1 (]: Began running node test.clove_imports.not_null_fct_clove_price_per_kg_country_month_id.0f2fd2c8bc
+[0m23:57:43.614114 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly test.clove_imports.not_null_stg_trademap__clove_import_values_country_code.5b336ffcbe, now test.clove_imports.not_null_fct_clove_price_per_kg_country_month_id.0f2fd2c8bc)
+[0m23:57:43.614395 [debug] [Thread-1 (]: Began compiling node test.clove_imports.not_null_fct_clove_price_per_kg_country_month_id.0f2fd2c8bc
+[0m23:57:43.613289 [debug] [Thread-3 (]: Re-using an available connection from the pool (formerly test.clove_imports.not_null_stg_trademap__clove_import_qty_period_month.303843b2e0, now test.clove_imports.accepted_values_fct_clove_price_per_kg_year__False__2016__2017__2018__2019__2020__2021__2022__2023__2024__2025__2026.39bb7ac2a6)
+[0m23:57:43.613736 [debug] [Thread-2 (]: Re-using an available connection from the pool (formerly test.clove_imports.not_null_stg_trademap__clove_import_values_period_month.0c3307328e, now test.clove_imports.assert_price_per_kg_is_realistic)
+[0m23:57:43.619592 [debug] [Thread-2 (]: Began compiling node test.clove_imports.assert_price_per_kg_is_realistic
+[0m23:57:43.621006 [debug] [Thread-2 (]: Writing injected SQL for node "test.clove_imports.assert_price_per_kg_is_realistic"
+[0m23:57:43.619318 [debug] [Thread-3 (]: Began compiling node test.clove_imports.accepted_values_fct_clove_price_per_kg_year__False__2016__2017__2018__2019__2020__2021__2022__2023__2024__2025__2026.39bb7ac2a6
+[0m23:57:43.618613 [debug] [Thread-1 (]: Writing injected SQL for node "test.clove_imports.not_null_fct_clove_price_per_kg_country_month_id.0f2fd2c8bc"
+[0m23:57:43.618957 [debug] [Thread-4 (]: Began executing node test.clove_imports.not_null_fct_clove_price_per_kg_price_usd_per_kg.20fbe7f70a
+[0m23:57:43.627498 [debug] [Thread-4 (]: Finished running node test.clove_imports.not_null_fct_clove_price_per_kg_price_usd_per_kg.20fbe7f70a
+[0m23:57:43.627928 [debug] [Thread-4 (]: Began running node test.clove_imports.unique_fct_clove_price_per_kg_country_month_id.cd943381bd
+[0m23:57:43.628262 [debug] [Thread-4 (]: Re-using an available connection from the pool (formerly test.clove_imports.not_null_fct_clove_price_per_kg_price_usd_per_kg.20fbe7f70a, now test.clove_imports.unique_fct_clove_price_per_kg_country_month_id.cd943381bd)
+[0m23:57:43.628571 [debug] [Thread-4 (]: Began compiling node test.clove_imports.unique_fct_clove_price_per_kg_country_month_id.cd943381bd
+[0m23:57:43.634947 [debug] [Thread-4 (]: Writing injected SQL for node "test.clove_imports.unique_fct_clove_price_per_kg_country_month_id.cd943381bd"
+[0m23:57:43.625359 [debug] [Thread-3 (]: Writing injected SQL for node "test.clove_imports.accepted_values_fct_clove_price_per_kg_year__False__2016__2017__2018__2019__2020__2021__2022__2023__2024__2025__2026.39bb7ac2a6"
+[0m23:57:43.628845 [debug] [Thread-2 (]: Began executing node test.clove_imports.assert_price_per_kg_is_realistic
+[0m23:57:43.635819 [debug] [Thread-2 (]: Finished running node test.clove_imports.assert_price_per_kg_is_realistic
+[0m23:57:43.636081 [debug] [Thread-1 (]: Began executing node test.clove_imports.not_null_fct_clove_price_per_kg_country_month_id.0f2fd2c8bc
+[0m23:57:43.637196 [debug] [Thread-1 (]: Finished running node test.clove_imports.not_null_fct_clove_price_per_kg_country_month_id.0f2fd2c8bc
+[0m23:57:43.636691 [debug] [Thread-4 (]: Began executing node test.clove_imports.unique_fct_clove_price_per_kg_country_month_id.cd943381bd
+[0m23:57:43.637944 [debug] [Thread-4 (]: Finished running node test.clove_imports.unique_fct_clove_price_per_kg_country_month_id.cd943381bd
+[0m23:57:43.638196 [debug] [Thread-3 (]: Began executing node test.clove_imports.accepted_values_fct_clove_price_per_kg_year__False__2016__2017__2018__2019__2020__2021__2022__2023__2024__2025__2026.39bb7ac2a6
+[0m23:57:43.638710 [debug] [Thread-3 (]: Finished running node test.clove_imports.accepted_values_fct_clove_price_per_kg_year__False__2016__2017__2018__2019__2020__2021__2022__2023__2024__2025__2026.39bb7ac2a6
+[0m23:57:43.639927 [debug] [MainThread]: Connection 'master' was properly closed.
+[0m23:57:43.640156 [debug] [MainThread]: Connection 'list_clove_main' was properly closed.
+[0m23:57:43.640318 [debug] [MainThread]: Connection 'test.clove_imports.not_null_fct_clove_price_per_kg_country_month_id.0f2fd2c8bc' was properly closed.
+[0m23:57:43.640463 [debug] [MainThread]: Connection 'test.clove_imports.assert_price_per_kg_is_realistic' was properly closed.
+[0m23:57:43.640603 [debug] [MainThread]: Connection 'test.clove_imports.accepted_values_fct_clove_price_per_kg_year__False__2016__2017__2018__2019__2020__2021__2022__2023__2024__2025__2026.39bb7ac2a6' was properly closed.
+[0m23:57:43.640744 [debug] [MainThread]: Connection 'test.clove_imports.unique_fct_clove_price_per_kg_country_month_id.cd943381bd' was properly closed.
+[0m23:57:43.642256 [debug] [MainThread]: Command end result
+[0m23:57:43.728724 [debug] [MainThread]: Wrote artifact WritableManifest to C:\dev\repos\git\clove-imports-dbt\target\manifest.json
+[0m23:57:43.731117 [debug] [MainThread]: Wrote artifact SemanticManifest to C:\dev\repos\git\clove-imports-dbt\target\semantic_manifest.json
+[0m23:57:43.769518 [debug] [MainThread]: Wrote artifact OsiDocument to C:\dev\repos\git\clove-imports-dbt\target\osi_document.json
+[0m23:57:43.776140 [debug] [MainThread]: Wrote artifact RunExecutionResult to C:\dev\repos\git\clove-imports-dbt\target\run_results.json
+[0m23:57:43.778611 [debug] [MainThread]: Acquiring new duckdb connection 'generate_catalog'
+[0m23:57:43.778950 [info ] [MainThread]: Building catalog
+[0m23:57:43.786684 [debug] [ThreadPool]: Acquiring new duckdb connection 'clove.information_schema'
+[0m23:57:43.796126 [debug] [ThreadPool]: Using duckdb connection "clove.information_schema"
+[0m23:57:43.796554 [debug] [ThreadPool]: On clove.information_schema: /* {"app": "dbt", "dbt_version": "1.12.8", "profile_name": "clove_imports", "target_name": "dev", "connection_name": "clove.information_schema"} */
+
+    
+    with tables as (
+      select *
+    from (
+        select
+            t.database_name as table_database,
+            t.schema_name as table_schema,
+            t.table_name as table_name,
+            'BASE TABLE' as table_type,
+            t.comment as table_comment
+        from duckdb_tables() t
+        where upper(t.database_name) = upper('clove')
+
+        union all
+
+        select
+            v.database_name as table_database,
+            v.schema_name as table_schema,
+            v.view_name as table_name,
+            'VIEW' as table_type,
+            v.comment as table_comment
+        from duckdb_views() v
+        where upper(v.database_name) = upper('clove')
+    ) catalog_tables
+      
+        where (
+
+                (
+                    upper(table_schema) = upper('main')
+                    and upper(table_name) = upper('cloves_world_imports_qty_2016_2026')
+                ) or 
+
+                (
+                    upper(table_schema) = upper('main')
+                    and upper(table_name) = upper('fct_clove_price_per_kg')
+                ) or 
+
+                (
+                    upper(table_schema) = upper('main')
+                    and upper(table_name) = upper('stg_trademap__clove_import_qty')
+                ) or 
+
+                (
+                    upper(table_schema) = upper('main')
+                    and upper(table_name) = upper('stg_trademap__clove_import_values')
+                ) or 
+
+                (
+                    upper(table_schema) = upper('main')
+                    and upper(table_name) = upper('cloves_world_imports_values_2016_2026')
+                ) or 
+
+                (
+                    upper(table_schema) = upper('main')
+                    and upper(table_name) = upper('int_clove_imports_joined')
+                ))
+    
+    ),
+    columns as (
+      select *
+    from (
+        select
+            c.database_name as table_database,
+            c.schema_name as table_schema,
+            c.table_name as table_name,
+            c.column_name as column_name,
+            c.column_index as column_index,
+            c.data_type as column_type,
+            c.comment as column_comment
+        from duckdb_columns() c
+        where upper(c.database_name) = upper('clove')
+    ) catalog_columns
+      
+        where (
+
+                (
+                    upper(table_schema) = upper('main')
+                    and upper(table_name) = upper('cloves_world_imports_qty_2016_2026')
+                ) or 
+
+                (
+                    upper(table_schema) = upper('main')
+                    and upper(table_name) = upper('fct_clove_price_per_kg')
+                ) or 
+
+                (
+                    upper(table_schema) = upper('main')
+                    and upper(table_name) = upper('stg_trademap__clove_import_qty')
+                ) or 
+
+                (
+                    upper(table_schema) = upper('main')
+                    and upper(table_name) = upper('stg_trademap__clove_import_values')
+                ) or 
+
+                (
+                    upper(table_schema) = upper('main')
+                    and upper(table_name) = upper('cloves_world_imports_values_2016_2026')
+                ) or 
+
+                (
+                    upper(table_schema) = upper('main')
+                    and upper(table_name) = upper('int_clove_imports_joined')
+                ))
+    
+    )
+    select
+        tables.table_database,
+        tables.table_schema,
+        tables.table_name,
+        tables.table_type,
+        tables.table_comment,
+        columns.column_name,
+        columns.column_index,
+        columns.column_type,
+        columns.column_comment,
+        null as table_owner
+    from tables
+    join columns using (table_database, table_schema, table_name)
+    order by table_schema, table_name, column_index
+  
+  
+[0m23:57:43.796880 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m23:57:43.806502 [debug] [ThreadPool]: SQL status: OK in 0.010 seconds
+[0m23:57:43.815498 [debug] [ThreadPool]: On clove.information_schema: Close
+[0m23:57:43.838719 [debug] [MainThread]: Wrote artifact CatalogArtifact to C:\dev\repos\git\clove-imports-dbt\target\catalog.json
+[0m23:57:43.867083 [debug] [MainThread]: Wrote artifact WritableManifest to C:\dev\repos\git\clove-imports-dbt\target\manifest.json
+[0m23:57:43.869341 [debug] [MainThread]: Wrote artifact SemanticManifest to C:\dev\repos\git\clove-imports-dbt\target\semantic_manifest.json
+[0m23:57:43.871414 [debug] [MainThread]: Wrote artifact OsiDocument to C:\dev\repos\git\clove-imports-dbt\target\osi_document.json
+[0m23:57:43.871704 [info ] [MainThread]: Catalog written to C:\dev\repos\git\clove-imports-dbt\target\catalog.json
+[0m23:57:43.872811 [debug] [MainThread]: Command `dbt docs generate` succeeded at 23:57:43.872695 after 1.31 seconds
+[0m23:57:43.873061 [debug] [MainThread]: Connection 'generate_catalog' was properly closed.
+[0m23:57:43.873244 [debug] [MainThread]: Connection 'clove.information_schema' was properly closed.
+[0m23:57:43.873522 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002031664A8D0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000020315162BA0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000020316737EE0>]}
+[0m23:57:43.873788 [debug] [MainThread]: Flushing usage events
+[0m23:57:45.188579 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m23:57:57.695193 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001F3C85663C0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001F3C6158CD0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001F3CAF0F890>]}
+
+
+============================== 23:57:57.700851 | e3f1124d-44a4-4ae6-99f0-c95e432c5b6c ==============================
+[0m23:57:57.700851 [info ] [MainThread]: Running with dbt=1.12.8
+[0m23:57:57.701611 [debug] [MainThread]: running dbt with arguments {'static_parser': 'True', 'no_print': 'None', 'version_check': 'True', 'target_path': 'None', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'maximum_seed_size_mib': '1', 'printer_width': '80', 'write_json': 'True', 'introspect': 'True', 'log_cache_events': 'False', 'empty': 'None', 'cache_selected_only': 'False', 'fail_fast': 'False', 'debug': 'False', 'log_format': 'default', 'profiles_dir': 'C:\\dev\\repos\\git\\clove-imports-dbt', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'partial_parse': 'True', 'use_colors': 'True', 'hints_enabled': 'True', 'indirect_selection': 'eager', 'use_experimental_parser': 'False', 'invocation_command': 'dbt docs serve', 'log_path': 'C:\\dev\\repos\\git\\clove-imports-dbt\\logs'}
+[0m23:57:57.999759 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': 'e3f1124d-44a4-4ae6-99f0-c95e432c5b6c', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001F3CB239E00>]}
+[0m23:57:58.055981 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': 'e3f1124d-44a4-4ae6-99f0-c95e432c5b6c', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001F3CB15BF00>]}
+[0m23:59:13.548212 [error] [MainThread]: [[31mERROR[0m]: Encountered an error:
+
+[0m23:59:13.584511 [error] [MainThread]: Traceback (most recent call last):
+  File "C:\dev\repos\git\clove-imports-dbt\venv\Lib\site-packages\dbt\cli\requires.py", line 198, in wrapper
+    result, success = func(*args, **kwargs)
+                      ~~~~^^^^^^^^^^^^^^^^^
+  File "C:\dev\repos\git\clove-imports-dbt\venv\Lib\site-packages\dbt\cli\requires.py", line 144, in wrapper
+    return func(*args, **kwargs)
+  File "C:\dev\repos\git\clove-imports-dbt\venv\Lib\site-packages\dbt\cli\requires.py", line 295, in wrapper
+    return func(*args, **kwargs)
+  File "C:\dev\repos\git\clove-imports-dbt\venv\Lib\site-packages\dbt\cli\requires.py", line 340, in wrapper
+    return func(*args, **kwargs)
+  File "C:\dev\repos\git\clove-imports-dbt\venv\Lib\site-packages\dbt\cli\requires.py", line 387, in wrapper
+    return func(*args, **kwargs)
+  File "C:\dev\repos\git\clove-imports-dbt\venv\Lib\site-packages\dbt\cli\main.py", line 323, in docs_serve
+    results = task.run()
+  File "C:\dev\repos\git\clove-imports-dbt\venv\Lib\site-packages\dbt\task\docs\serve.py", line 29, in run
+    httpd.serve_forever()
+    ~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\USER\AppData\Local\Python\pythoncore-3.14-64\Lib\socketserver.py", line 235, in serve_forever
+    ready = selector.select(poll_interval)
+  File "C:\Users\USER\AppData\Local\Python\pythoncore-3.14-64\Lib\selectors.py", line 314, in select
+    r, w, _ = self._select(self._readers, self._writers, [], timeout)
+              ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\USER\AppData\Local\Python\pythoncore-3.14-64\Lib\selectors.py", line 305, in _select
+    r, w, x = select.select(r, w, w, timeout)
+              ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+KeyboardInterrupt
+
+[0m23:59:13.585775 [debug] [MainThread]: Command `dbt docs serve` failed at 23:59:13.585643 after 76.06 seconds
+[0m23:59:13.586210 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001F3CB553E50>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001F3CB64C050>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001F3CB5474D0>]}
+[0m23:59:13.586516 [debug] [MainThread]: Flushing usage events
+[0m23:59:14.831617 [debug] [MainThread]: An error was encountered while trying to flush usage events
